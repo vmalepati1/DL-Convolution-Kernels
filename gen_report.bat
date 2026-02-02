@@ -1,0 +1,1 @@
+ncu --set full --export report.necu-rep ./reg_unroll_tiled_conv2d.exe
